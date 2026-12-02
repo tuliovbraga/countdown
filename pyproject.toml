@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "countdown-practice"
+version = "1.1.0"
+description = "Practice game, solver and case study for the Countdown numbers round"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "numpy"]
+notebook = ["jupyter", "numpy", "pandas", "matplotlib"]
+
+[project.scripts]
+countdown = "countdown.cli:main"
+
+[tool.setuptools]
+packages = ["countdown"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
