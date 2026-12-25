@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "countdown-practice"
+version = "1.3.0"
+description = "A playable Countdown game, exhaustive solvers and a statistical investigation of what’s possible, what’s findable, and what makes a good strategy."
+authors = [{ name = "Tulio Braga" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyter", "nbclient", "ipykernel", "numpy", "pandas", "matplotlib"]
+notebook = ["jupyter", "numpy", "pandas", "matplotlib"]
+
+[project.scripts]
+countdown = "countdown.cli:main"
+
+[tool.setuptools]
+packages = ["countdown", "countdown.letters"]
+
+[tool.setuptools.package-data]
+"countdown.letters" = ["data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

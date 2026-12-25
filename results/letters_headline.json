@@ -1,0 +1,50 @@
+{
+  "vowels": {
+    "3": {
+      "score": 7.21195,
+      "ci": 0.0273640222113157,
+      "nine": 2.6599999999999997,
+      "seven_plus": 71.86
+    },
+    "4": {
+      "score": 7.37675,
+      "ci": 0.03268351424434293,
+      "nine": 4.095,
+      "seven_plus": 72.11
+    },
+    "5": {
+      "score": 6.7859,
+      "ci": 0.02182909129662849,
+      "nine": 1.2850000000000001,
+      "seven_plus": 59.275
+    }
+  },
+  "vocabulary_reach": {
+    "35": 60.18,
+    "50": 75.87,
+    "70": 100.0
+  },
+  "endings_reach": 60.760000000000005,
+  "pools": {
+    "3": {
+      "Countdown stacks": 7.21195,
+      "uniform stacks": 5.68895
+    },
+    "4": {
+      "Countdown stacks": 7.37675,
+      "uniform stacks": 5.7525
+    },
+    "5": {
+      "Countdown stacks": 6.7859,
+      "uniform stacks": 5.5363
+    }
+  },
+  "last_letter": {
+    "boards": 2000,
+    "always_vowel": 7.162264012896825,
+    "always_consonant": 7.351899896480331,
+    "look_first": 7.635598089199448,
+    "gain": 0.2836981927191166,
+    "vowel_better": 31.35
+  }
+}

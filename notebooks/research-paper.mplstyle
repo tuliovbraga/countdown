@@ -1,0 +1,25 @@
+# Braga palette: ivory paper, ink text, one colour per series.
+figure.facecolor: F3EBDD
+axes.facecolor: F3EBDD
+savefig.facecolor: F3EBDD
+savefig.transparent: False
+savefig.dpi: 300
+savefig.bbox: tight
+figure.dpi: 100
+text.color: 39342E
+axes.labelcolor: 39342E
+axes.edgecolor: 39342E
+xtick.color: 39342E
+ytick.color: 39342E
+axes.prop_cycle: cycler('color', ['607D8B', '98724D', '718167', 'A05245', '796681'])
+axes.grid: True
+axes.grid.axis: y
+grid.color: B9B1A5
+grid.linewidth: 0.6
+axes.axisbelow: True
+axes.spines.top: False
+axes.spines.right: False
+axes.titlelocation: left
+font.family: sans-serif
+font.sans-serif: IBM Plex Sans, DejaVu Sans
+svg.hashsalt: countdown
